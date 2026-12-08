@@ -4,7 +4,7 @@ An OpenCode plugin that shows which model OpenRouter actually used when you pick
 
 ![Desktop pill showing the routed model and last call cost](docs/pill.png)
 
-![Desktop pill showing another routed model and last call cost](docs/pill-kimi.png)
+![Desktop pill showing another routed model and last call cost](docs/pill-kimi-dark.png)
 
 ## Compatibility
 
